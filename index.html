@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- TEXT SECTION -->
+    <div class="side-text">
+        <h1>TODO<br>LIST</h1>
+        <p>PLAN • FOCUS • COMPLETE</p>
+    </div>
+
+    <!-- TODO APP -->
+    <div class="app">
+
+        <!-- INPUT CARD -->
+        <div class="card input-card">
+            <input type="text" id="taskInput" placeholder="Task Plan">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        
+        <!-- TASK LIST (Initially hidden) -->
+         <div class="card" id="listCard" style="display: none;">
+            <ul id="taskList"></ul>
+         </div>
+
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
+
+

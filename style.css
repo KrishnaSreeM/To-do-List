@@ -1,0 +1,224 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* 🌈 BACKGROUND – SOFT CUTE GRADIENT */
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 20%, #fbcfe8, transparent 45%),
+        radial-gradient(circle at 85% 80%, #ddd6fe, transparent 45%),
+        linear-gradient(135deg, #0f172a, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f9fafb;
+    padding: 20px;
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+    gap: 90px;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* SIDE TEXT */
+
+.side-text h1 {
+    font-size: 96px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: 6px;
+
+    /* DARK GRADIENT */
+    background: linear-gradient(135deg, #475569, #1e293b);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* REMOVE GLOW – DARK FEEL */
+    text-shadow: none;
+}
+
+.side-text p {
+    margin-top: 16px;
+    letter-spacing: 5px;
+    font-size: 14px;
+
+    /* DARK MUTED TEXT */
+    color: rgba(203,213,225,0.6);
+}
+
+
+
+/* APP */
+.app {
+    width: 440px;
+    max-width: 100%;
+}
+
+/* 💎 GLASS CARD – SOFT */
+.card {
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.14),
+        rgba(255,255,255,0.06)
+    );
+    backdrop-filter: blur(22px);
+    border-radius: 26px;
+    padding: 24px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.6);
+}
+
+/* INPUT */
+.input-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 80px;              /* 🔒 CARD HEIGHT FIXED */
+}
+
+
+
+.input-card input {
+    flex: 1;
+    height: 48px;              /* 🔒 FIXED */
+    line-height: 48px;         /* 🔒 SAME */
+    padding: 0 6px;            /* 🔒 vertical padding ZERO */
+    font-size: 15px;
+
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.35);
+    color: white;
+    outline: none;
+}
+
+
+
+.input-card input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+/* 💕 ADD BUTTON – CUTE */
+.input-card button {
+    height: 48px;              /* 🔒 SAME AS INPUT */
+    min-width: 110px;          /* 🔒 WIDTH LOCK */
+    padding: 0 36px;
+
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #f472b6, #a78bfa);
+    color: white;
+    font-weight: 600;
+
+    box-shadow: 0 10px 30px rgba(244,114,182,0.45);
+}
+
+.input-card input,
+.input-card button {
+    flex-shrink: 0;   /* 🔒 movement killer */
+}
+
+
+
+.input-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 40px rgba(167,139,250,0.6);
+}
+
+/* LIST */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 4px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+li span {
+    cursor: pointer;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    opacity: 0.45;
+}
+
+/* 🎀 ACTION ICONS */
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions i {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.actions i:hover {
+    transform: scale(1.12);
+}
+
+/* EDIT – LAVENDER */
+.actions .edit {
+    background: linear-gradient(135deg, #a5b4fc, #818cf8);
+}
+
+/* DELETE – SOFT PINK */
+.actions .delete {
+    background: linear-gradient(135deg, #fb7185, #f43f5e);
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .side-text {
+        order: -1;
+    }
+
+    .side-text h1 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .input-card {
+        flex-direction: column;
+    }
+
+    .input-card button {
+        width: 100%;
+    }
+
+    .side-text h1 {
+        font-size: 48px;
+    }
+}
